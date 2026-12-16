@@ -82,7 +82,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .logo-badge {
   width: 92px; height: 92px; border-radius: 22px; margin: 0 auto 10px;
   display: grid; place-items: center;
-  background: #141018;
+  background: #0f0d12;
   box-shadow: 0 12px 28px rgba(255, 77, 46, .35), 0 0 0 1px rgba(255, 176, 32, .16);
   overflow: hidden;
   padding: 0;
