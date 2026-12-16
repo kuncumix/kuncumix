@@ -80,22 +80,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ---------- HERO ---------- */
 .hero { padding: 18px 16px 12px; text-align: center; }
 .logo-badge {
-  width: 68px; height: 68px; border-radius: 20px; margin: 0 auto 10px;
+  width: 92px; height: 92px; border-radius: 22px; margin: 0 auto 10px;
   display: grid; place-items: center;
   background: #141018;
-  box-shadow: 0 12px 28px rgba(255, 77, 46, .38), 0 0 0 1px rgba(255, 176, 32, .14);
+  box-shadow: 0 12px 28px rgba(255, 77, 46, .35), 0 0 0 1px rgba(255, 176, 32, .16);
   overflow: hidden;
   padding: 0;
   font-size: 0;
 }
 .logo-badge img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.hero-cover {
-  width: min(720px, 100%); margin: 0 auto 12px;
-  aspect-ratio: 16 / 10; border-radius: 20px; overflow: hidden;
-  border: 1px solid var(--line); background: #0b0a0e;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 77, 46, .14);
-}
-.hero-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hero h1 { font-size: 1.28rem; margin: 0 0 3px; letter-spacing: -.4px; }
 .tagline { color: var(--muted); font-size: .8rem; margin: 0 0 11px; }
 
