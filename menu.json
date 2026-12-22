@@ -5,7 +5,7 @@
     "tagline": "Gece Dönercisi",
     "subtitle": "Elazığ · Hatay usulü tavuk döner & dürüm",
     "area": "Elazığ",
-    "logo": "assets/logo.png",
+    "logo": "assets/logo.svg",
     "phone": "0506 578 31 31",
     "whatsapp": "905065783131",
     "address": "Ataşehir, Ergenekon Sk. 2071 6/A, 23000 Elazığ Merkez/Elazığ",
@@ -311,70 +311,70 @@
           "id": "cola-330",
           "name": "Cola 330 ml",
           "desc": "Kutu içecek",
-          "price": 60,
+          "price": 75,
           "image": "assets/products/cola-330.jpg"
         },
         {
           "id": "fanta-330",
           "name": "Fanta 330 ml",
           "desc": "Kutu içecek",
-          "price": 60,
+          "price": 75,
           "image": "assets/products/fanta-330.jpg"
         },
         {
           "id": "sprite-330",
           "name": "Sprite 330 ml",
           "desc": "Kutu içecek",
-          "price": 60,
+          "price": 75,
           "image": "assets/products/sprite-330.jpg"
         },
         {
           "id": "cola-1lt",
           "name": "Cola 1 lt",
           "desc": "Pet şişe",
-          "price": 80,
+          "price": 100,
           "image": "assets/products/cola-1lt.jpg"
         },
         {
           "id": "cola-25",
           "name": "Cola 2,5 lt",
           "desc": "Pet şişe",
-          "price": 110,
+          "price": 140,
           "image": "assets/products/cola-25.jpg"
         },
         {
           "id": "fusetea-seftali",
           "name": "Fuse Tea Şeftali (33 cl.)",
           "desc": "Kutu içecek",
-          "price": 60,
+          "price": 75,
           "image": "assets/products/fusetea-seftali.jpg"
         },
         {
           "id": "fusetea-limon",
           "name": "Fuse Tea Limon (33 cl.)",
           "desc": "Kutu içecek",
-          "price": 60,
+          "price": 75,
           "image": "assets/products/fusetea-limon.jpg"
         },
         {
           "id": "fusetea-mango",
           "name": "Fuse Tea Mango & Ananas (33 cl.)",
           "desc": "Kutu içecek",
-          "price": 60,
+          "price": 75,
           "image": "assets/products/fusetea-mango.jpg"
         },
         {
           "id": "soda-mango-ananas",
           "name": "Mangolu & Ananaslı Soda (20 cl.)",
           "desc": "Cam şişe",
-          "price": 40,
+          "price": 50,
           "image": "assets/products/soda-mango-ananas.jpg"
         },
         {
           "id": "soda-limon",
           "name": "Limonlu Soda (20 cl.)",
           "desc": "Cam şişe",
-          "price": 40,
+          "price": 50,
           "image": "assets/products/soda-limon.jpg"
         },
         {
@@ -388,21 +388,28 @@
           "id": "soda-karpuz",
           "name": "Karpuzlu Soda (20 cl.)",
           "desc": "Cam şişe",
-          "price": 40,
+          "price": 50,
           "image": "assets/products/soda-karpuz.jpg"
+        },
+        {
+          "id": "cam-sise-kola",
+          "name": "Cam Şişe Kola",
+          "desc": "Cam şişe kola",
+          "price": 60,
+          "image": "assets/products/cam-sise-kola.jpg"
         },
         {
           "id": "cola-turka-1l",
           "name": "Cola Turka (1 L.)",
           "desc": "Pet şişe",
-          "price": 80,
+          "price": 100,
           "image": "assets/products/cola-turka-1l.jpg"
         },
         {
           "id": "cola-turka-33",
           "name": "Cola Turka (33 cl.)",
           "desc": "Kutu içecek",
-          "price": 60,
+          "price": 75,
           "image": "assets/products/cola-turka-33.jpg"
         }
       ]
